@@ -2,6 +2,17 @@
 
 ######This page will be documentation of all the settings
 
+#####Shapes:  
+Conical  
+Inverse Conical  
+Spherical  
+Hemispherical  
+Cylindrical  
+Tapered Cylindrical  
+Inverse Tapered Cylindrical  
+Flame  
+Tend Flame  
+Custom Shape  
 
 ####Geometry Settings:
 ***
@@ -16,10 +27,10 @@ The bevel resolution of the curves
 The resolution along the curves  
 
 **Handle Type**  
-The type of handles used in the spline  
+The type of bézier curve handles used in the spline. Vector or Auto  
 
 **Shape**  
-The overall shape of the tree  
+The overall shape of the tree. Choice of [Shapes](#shapes)  
 
 **Custom Shape**  
 custom shape branch length at (Base, Middle, Middle Position, Top)  
@@ -41,7 +52,6 @@ The tree scale
 
 **Scale Variation**  
 The variation in the tree scale  
-
 
 ####Branch Radius Settings:
 ***
@@ -281,6 +291,7 @@ Whether animation is added to the leaves
 
 **Fast Preview**  
 Disable armature modifier, hide tree, and set bone display to wire, for fast playback  
+If MakeMesh: Disable skin modifier and hide armature  
 
 **Animation Speed**  
 Adjust speed of animation, relative to scene frame rate  
@@ -288,6 +299,7 @@ Adjust speed of animation, relative to scene frame rate
 **Loop Frames**  
 Number of frames to make the animation loop for, zero is disabled  
 
+######Wind Settings:
 **Overall Wind Strength**  
 The intensity of the wind to apply to the armature  
 
@@ -297,6 +309,7 @@ The amount of directional movement, (from the positive Y direction)
 **Wind Gust Frequency**  
 The Frequency of directional movement  
 
+######Leaf Wind Settings:
 **Amplitude**  
 Multiplier for noise amplitude  
 
@@ -306,6 +319,7 @@ Multiplier for noise frequency
 **Randomness**  
 Random offset in noise  
 
+######Mesh Generation and Armature Simplification:
 **Make Mesh**  
 Convert curves to mesh, uses skin modifier, enables armature simplification  
 
