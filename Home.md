@@ -23,7 +23,6 @@ The overall shape of the tree
 
 **Custom Shape**  
 custom shape branch length at (Base, Middle, Middle Position, Top)  
-set per branching level
 
 **Secondary Branches Shape**  
 The shape of secondary splits  
@@ -75,7 +74,7 @@ Set radius at branch tips to zero
 Root radius factor  
 
 **Auto Taper**  
-Calculate taper automaticly based on branch lengths  
+Calculate taper automatically based on branch lengths  
 
 **Taper**  
 The fraction of tapering on each branch  
@@ -140,6 +139,9 @@ set per branching level
 
 **Branching Mode**  
 Branching and Rotation Mode  
+Original: rotate around each branch  
+Rotate: evenly distribute  branches to point outward from center of tree  
+Random" choose random point  
 
 **Curve Resolution**  
 The number of segments on each branch  
@@ -185,7 +187,7 @@ Branch upward attraction
 set per branching level
 
 **Use old down angle variation**  
-False  
+Use old down angle variation  
 
 **Use parent angle**  
 (first level) Rotate branch to match parent branch  
@@ -292,14 +294,14 @@ The intensity of the wind to apply to the armature
 **Wind Gust Strength**  
 The amount of directional movement, (from the positive Y direction)  
 
-**Wind Gust Fequency**  
-The Fequency of directional movement  
+**Wind Gust Frequency**  
+The Frequency of directional movement  
 
 **Amplitude**  
 Multiplier for noise amplitude  
 
 **Frequency**  
-Multiplier for noise fequency  
+Multiplier for noise frequency  
 
 **Randomness**  
 Random offset in noise  
