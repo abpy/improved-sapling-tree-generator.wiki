@@ -36,7 +36,7 @@ The overall shape of the tree. Choice of [Shapes](#shapes)
 custom shape branch length at (Base, Middle, Middle Position, Top)  
 
 **Secondary Branches Shape**  
-The shape of secondary splits  
+The shape of secondary splits. Choice of [Shapes](#shapes)  
 
 **Branch Distribution**  
 Adjust branch spacing to put more branches at the top or bottom of the tree  
@@ -137,6 +137,7 @@ set per branching level
 
 **Rotate Angle**  
 The angle of a new branch around the one it grew from (negative values make branches rotate opposite from the previous one)  
+For the first level (trunk), controls the rotation angle of a branch split relative to the previous split.  
 set per branching level
 
 **Rotate Angle Variation**  
@@ -151,7 +152,7 @@ set per branching level
 Branching and Rotation Mode  
 Original: rotate around each branch  
 Rotate: evenly distribute  branches to point outward from center of tree  
-Random" choose random point  
+Random: choose random point  
 
 **Curve Resolution**  
 The number of segments on each branch  
@@ -197,7 +198,7 @@ Branch upward attraction
 set per branching level
 
 **Use old down angle variation**  
-Use old down angle variation  
+Use old method of down angle variation. useful for converting old presets  
 
 **Use parent angle**  
 (first level) Rotate branch to match parent branch  
@@ -235,7 +236,8 @@ Power which determines the shape of the lower portion of the envelope
 Whether the leaves are shown  
 
 **Leaf Shape**  
-The shape of the leaves, rectangular are UV mapped  
+The shape of the leaves  
+Choice of Hexagonal, Rectangular, DupliFaces, and DupliVerts
 
 **Leaf Object**  
 Object to use for leaf instancing if Leaf Shape is DupliFaces or DupliVerts  
@@ -244,7 +246,7 @@ Object to use for leaf instancing if Leaf Shape is DupliFaces or DupliVerts
 Maximum number of leaves per branch (negative values grow leaves from branch tip (palmate compound leaves))  
 
 **Leaf Distribution**  
-The way leaves are distributed on branches  
+The way leaves are distributed on branches. Choice of [Shapes](#shapes)  
 
 **Leaf Down Angle**  
 The angle between a new leaf and the branch it grew from  
