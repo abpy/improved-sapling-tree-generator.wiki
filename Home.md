@@ -75,13 +75,13 @@ Variation in the radius scale
 Power which defines the radius of a branch compared to the radius of the branch it grew from  
 
 **Minimum Radius**  
-Minimum branch Radius  
+Minimum branch Radius, to prevent needle-thin branches  
 
 **Close Tip**  
 Set radius at branch tips to zero  
 
 **Root Flare**  
-Root radius factor  
+Multiplier for radius to make trunk flare out at its base  
 
 **Auto Taper**  
 Calculate taper automatically based on branch lengths  
@@ -99,10 +99,10 @@ set per branching level
 ***
 
 **Levels**  
-Number of recursive branches  
+Number of recursive levels of branching  
 
 **Base Splits**  
-Number of trunk splits at its base  
+Number of splits at the base of the trunk  
 
 **Trunk Height**  
 Fraction of tree height with no branches  
@@ -117,10 +117,10 @@ Fraction of tree height with no splits
 Put more splits at the top or bottom of the tree  
 
 **Split relative to length**  
-Split proportional to branch length  
+Make splitting amount proportional to branch length  
 
 **Branches**  
-The number of branches grown at each level  
+The max number of branches grown at each level  
 set per branching level
 
 **Segment Splits**  
@@ -149,7 +149,7 @@ Branch outward attraction
 set per branching level
 
 **Branching Mode**  
-Branching and Rotation Mode  
+Method to use for positioning and rotating branches around trunk. for second level only  
 Original: rotate around each branch  
 Rotate: evenly distribute  branches to point outward from center of tree  
 Random: choose random point  
