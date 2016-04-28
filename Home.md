@@ -1,6 +1,7 @@
 #####Welcome to the improved-sapling-tree-generator wiki!
 
 ######This page will be documentation of all the settings
+######For information on using the settings go to [Tips](https://github.com/abpy/improved-sapling-tree-generator/wiki/Tips)
 
 #####Shapes:  
 Conical  
