@@ -246,6 +246,9 @@ Object to use for leaf instancing if Leaf Shape is DupliFaces or DupliVerts
 **Leaves**  
 Maximum number of leaves per branch (negative values grow leaves from branch tip (palmate compound leaves))  
 
+**Leaf Base Size**  
+Fraction of branch length with no leaves  
+
 **Leaf Distribution**  
 The way leaves are distributed on branches. Choice of [Shapes](#shapes)  
 
