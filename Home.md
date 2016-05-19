@@ -151,9 +151,9 @@ set per branching level
 
 **Branching Mode**  
 Method to use for positioning and rotating branches around trunk. for second level only  
-Original: rotate around each branch  
-Rotate: evenly distribute  branches to point outward from center of tree  
-Random: choose random point  
+ * Original: rotate around each branch  
+ * Rotate: evenly distribute  branches to point outward from center of tree  
+ * Random: choose random point  
 
 **Curve Resolution**  
 The number of segments on each branch  
@@ -248,6 +248,14 @@ Maximum number of leaves per branch (negative values grow leaves from branch tip
 
 **Leaf Distribution**  
 The way leaves are distributed on branches. Choice of [Shapes](#shapes)  
+
+**Leaf Type**  
+The arrangement of leaves on the stem. Choice of:  
+ * Rotated Alternate: leaves rotate around the stem and face upwards  
+ * Rotated Opposite: pairs of leaves rotate around the stem and face upwards  
+ * Alternate: leaves sprout alternately from each side of the stem, uses rotate angle  
+ * Opposite: pairs of leaves sprout from opposite sides of stem, uses rotate angle  
+ * Palmately Compound: multiple leaves radiating from stem tip, uses rotate angle for spread angle  
 
 **Leaf Down Angle**  
 The angle between a new leaf and the branch it grew from  
