@@ -114,7 +114,7 @@ Factor to decrease base size for each level
 **Split Height**  
 Fraction of tree height with no splits  
 
-**splitBias**  
+**Split Bias**  
 Put more splits at the top or bottom of the tree  
 
 **Split relative to length**  
