@@ -267,10 +267,10 @@ The angle between a new leaf and the branch it grew from
 Angle to decrease Down Angle by towards end of parent branch (negative values add random variation)  
 
 **Leaf Rotate Angle**  
-The angle of a new leaf around the one it grew from (negative values make leaves rotate opposite from the previous one)  
+The angle of leaves for alternate and opposite leaves, The spread angle for palmately compound leaves
 
-**Leaf Rotate Angle Variation**  
-Variation in the rotate angle  
+**Rotation Variation**  
+Add randomness to leaf orientation 
 
 **Leaf Scale**  
 The scaling applied to the whole leaf  
