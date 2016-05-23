@@ -243,6 +243,10 @@ Choice of Hexagonal, Rectangular, DupliFaces, and DupliVerts
 **Leaf Object**  
 Object to use for leaf instancing if Leaf Shape is DupliFaces or DupliVerts  
 
+**Leaf Object Axes**  
+ * **Leaf Tip Axis** Set this to the axis the leaf tip is pointing along.  
+ * **Leaf Top Axis** Set this to the axis the leaf top is facing toward.  
+
 **Leaves**  
 Maximum number of leaves per branch (negative values grow leaves from branch tip (palmate compound leaves))  
 
@@ -264,7 +268,7 @@ The arrangement of leaves on the stem. Choice of:
 The angle between a new leaf and the branch it grew from  
 
 **Leaf Down Angle Variation**  
-Angle to decrease Down Angle by towards end of parent branch (negative values add random variation)  
+Angle to decrease Down Angle by towards end of parent branch  
 
 **Leaf Rotate Angle**  
 The angle of leaves for alternate and opposite leaves, The spread angle for palmately compound leaves
