@@ -153,7 +153,7 @@ set per branching level
 Method to use for positioning and rotating branches around trunk. for second level only  
  * Original: rotate around each branch  
  * Rotate: evenly distribute  branches to point outward from center of tree  
- * Random: choose random point  
+ * Distance: remove overlapping branches
 
 **Curve Resolution**  
 The number of segments on each branch  
