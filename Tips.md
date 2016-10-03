@@ -6,3 +6,5 @@ Use a negative curvature setting and negative Vertical Attraction to make more v
 
 With opposite leaf modes, odd and even numbers of leaves controls if 1 or 2 leaves sprout from the stem tip
 
+Branch rotation for the trunk and first level should usually be left at the defaults of 99.5 and 137.5, as these numbers are chosen specifically to produce the best rotations and distribution [more about this](https://www.youtube.com/watch?v=ahXIMUkSXX0)
+
