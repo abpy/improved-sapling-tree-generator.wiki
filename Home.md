@@ -1,9 +1,9 @@
-#####Welcome to the improved-sapling-tree-generator wiki!
+##### Welcome to the improved-sapling-tree-generator wiki!
 
-######This page will be documentation of all the settings
-######For information on using the settings go to [Tips](https://github.com/abpy/improved-sapling-tree-generator/wiki/Tips)
+###### This page will be documentation of all the settings
+###### For information on using the settings go to [Tips](https://github.com/abpy/improved-sapling-tree-generator/wiki/Tips)
 
-#####Shapes:  
+##### Shapes:  
 Conical  
 Inverse Conical  
 Spherical  
@@ -15,7 +15,7 @@ Flame
 Tend Flame  
 Custom Shape  
 
-####Geometry Settings:
+#### Geometry Settings:
 ***
 
 **Bevel**  
@@ -54,7 +54,7 @@ The tree scale
 **Scale Variation**  
 The variation in the tree scale  
 
-####Branch Radius Settings:
+#### Branch Radius Settings:
 ***
 
 **Bevel**  
@@ -96,7 +96,7 @@ multiply radius by this factor
 set per branching level
 
 
-####Branch Splitting Settings:
+#### Branch Splitting Settings:
 ***
 
 **Levels**  
@@ -160,7 +160,7 @@ The number of segments on each branch
 set per branching level
 
 
-####Branch Growth Settings:
+#### Branch Growth Settings:
 ***
 
 **Taper Crown**  
@@ -205,7 +205,7 @@ Use old method of down angle variation. useful for converting old presets
 (first level) Rotate branch to match parent branch  
 
 
-####Pruning Settings:
+#### Pruning Settings:
 ***
 
 **Prune**  
@@ -230,7 +230,7 @@ Power which determines the shape of the upper portion of the envelope
 Power which determines the shape of the lower portion of the envelope  
 
 
-####Leaves Settings:
+#### Leaves Settings:
 ***
 
 **Show Leaves**  
@@ -295,7 +295,7 @@ Leaves face upwards
 Leaf vertical attraction  
 
 
-####Armature and Animation Settings:
+#### Armature and Animation Settings:
 ***
 
 **Use Armature**  
@@ -317,7 +317,7 @@ Adjust speed of animation, relative to scene frame rate
 **Loop Frames**  
 Number of frames to make the animation loop for, zero is disabled  
 
-######Wind Settings:
+###### Wind Settings:
 **Overall Wind Strength**  
 The intensity of the wind to apply to the armature  
 
@@ -327,7 +327,7 @@ The amount of directional movement, (from the positive Y direction)
 **Wind Gust Frequency**  
 The Frequency of directional movement  
 
-######Leaf Wind Settings:
+###### Leaf Wind Settings:
 **Amplitude**  
 Multiplier for noise amplitude  
 
@@ -337,7 +337,7 @@ Multiplier for noise frequency
 **Randomness**  
 Random offset in noise  
 
-######Mesh Generation and Armature Simplification:
+###### Mesh Generation and Armature Simplification:
 **Make Mesh**  
 Convert curves to mesh, uses skin modifier, enables armature simplification  
 
