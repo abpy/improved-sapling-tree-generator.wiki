@@ -248,7 +248,7 @@ Object to use for leaf instancing if Leaf Shape is DupliFaces or DupliVerts
  * **Leaf Top Axis** Set this to the axis the leaf top is facing toward.  
 
 **Leaves**  
-Maximum number of leaves per branch (negative values grow leaves from branch tip (palmate compound leaves))  
+Maximum number of leaves per branch  
 
 **Leaf Base Size**  
 Fraction of branch length with no leaves  
@@ -257,12 +257,13 @@ Fraction of branch length with no leaves
 The way leaves are distributed on branches. Choice of [Shapes](#shapes)  
 
 **Leaf Type**  
-The arrangement of leaves on the stem. Choice of:  
- * Rotated Alternate: leaves rotate around the stem and face upwards  
- * Rotated Opposite: pairs of leaves rotate around the stem and face upwards  
- * Alternate: leaves sprout alternately from each side of the stem, uses rotate angle  
- * Opposite: pairs of leaves sprout from opposite sides of stem, uses rotate angle  
- * Palmately Compound: multiple leaves radiating from stem tip, uses rotate angle for spread angle  
+The arrangement of leaves on the stem. Choice of:
+ * Rotated Alternate: leaves rotate around the stem and face upwards
+ * Rotated Opposite: pairs of leaves rotate around the stem and face upwards
+ * Alternate: leaves sprout alternately from each side of the stem, uses rotate angle
+ * Opposite: pairs of leaves sprout from opposite sides of stem, uses rotate angle
+ * Palmately Compound: multiple leaves radiating from stem tip, uses rotate angle for spread angle
+ * Radial: leaves rotate around the stem
 
 **Leaf Down Angle**  
 The angle between a new leaf and the branch it grew from  
