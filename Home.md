@@ -75,6 +75,9 @@ Variation in the radius scale
 **Branch Radius Ratio**  
 Power which defines the radius of a branch compared to the radius of the branch it grew from  
 
+**Split Radius Ratio**  
+Reduce diameter of stems after splits by this factor  
+
 **Minimum Radius**  
 Minimum branch Radius, to prevent needle-thin branches  
 
